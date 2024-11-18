@@ -2,7 +2,6 @@
 title: NVIDIA
 description: For NVIDIA GPU users
 ---
-# NVIDIA
 
 HyDE's installation automates the installation of NVIDIA drivers and nvidia-utils.
 
