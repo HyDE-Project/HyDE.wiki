@@ -15,9 +15,7 @@ SwayOSD is already supported by HyDE. You just need to manually add the daemon f
 <details>
     <summary>Configuration for SwayOSD</summary>
 
-    ```sh
     exec-once = swayosd-server # enable swayosd service
     exec-once = $(pkexec swayosd-libinput-backend) # swayosd service for keyboard input (requires to be run in a subshell)
-    ```
 
 </details>
