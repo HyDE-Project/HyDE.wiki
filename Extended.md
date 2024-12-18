@@ -1,6 +1,6 @@
 ---
 title: Extended
-description: Extending HyDE capa
+description: Extending HyDE capabilities
 ---
 
 HyDE is a lightweight, modular dotfiles repository. This guide explains how to extend HyDE to support additional tools.
