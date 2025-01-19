@@ -27,11 +27,15 @@ cd ~/HyDE/Scripts
 ```
 
 > [!TIP]
-> You can also add any other apps you wish to install alongside HyDE to `Scripts/custom_apps.lst` and pass the file as a parameter to install it like so:
+> You can also add any other apps you wish to install alongside HyDE to `Scripts/pkg_user.lst` and pass the file as a parameter to install it like so:
 >
-> ```sh
-> ./install.sh custom_apps.lst
+> ```shell
+> ./install.sh pkg_user.lst
 > ```
+
+> [!IMPORTANT]
+> Refer your list from `Scripts/pkg_extra.lst`
+> or you can `cp  Scripts/pkg_extra.lst Scripts/pkg_user.lst` if you wish to install all extra packages.
 
 #### Granular and Manual Installation
 
@@ -58,11 +62,11 @@ The install script can be executed in different modes,
 ./install.sh
 ```
 
-- for full or minimal hyprland installation + your favorite packages (ex. `custom_apps.lst`)
+- for full or minimal hyprland installation + your favorite packages (ex. `pkg_user.lst`)
 
 ```shell
-./install.sh custom_apps.lst # full install custom_hypr.lst + custom_app.lst with configs
-./install.sh -i custom_apps.lst # minimal install custom_hypr.lst + custom_app.lst without configs
+./install.sh pkg_user.lst # full install pkg_core.lst + pkg_user.lst with configs
+./install.sh -i pkg_user.lst # minimal install pkg_core.lst + pkg_user.lst without configs
 ```
 
 - each [section](#process) can also be independently executed as,
